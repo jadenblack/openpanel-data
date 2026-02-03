@@ -17,7 +17,7 @@
     "@openpanel/validation": "workspace:*",
     "@seventy-seven/sdk": "0.0.0-beta.2",
     "@trpc-limiter/redis": "^0.0.2",
-    "@trpc/server": "^10.45.2",
+    "@trpc/server": "^10.45.3",
     "@trpc/client": "^10.45.2",
     "bcrypt": "^5.1.1",
     "date-fns": "^3.3.1",
