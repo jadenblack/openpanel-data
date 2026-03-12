@@ -34,10 +34,10 @@
     "@openpanel/redis": "workspace:*",
     "@openpanel/trpc": "workspace:*",
     "@openpanel/validation": "workspace:*",
-    "@trpc/server": "^11.6.0",
-    "ai": "^4.2.10",
+    "@trpc/server": "^11.8.0",
+    "ai": "^5.0.52",
     "fast-json-stable-hash": "^1.0.3",
-    "fastify": "^5.6.1",
+    "fastify": "^5.8.1",
     "fastify-metrics": "^12.1.0",
     "fastify-raw-body": "^5.0.0",
     "jsonwebtoken": "^9.0.2",
@@ -61,7 +61,7 @@
     "@types/sqlstring": "^2.3.2",
     "@types/uuid": "^10.0.0",
     "@types/ws": "^8.5.14",
-    "js-yaml": "^4.1.0",
+    "js-yaml": "^4.1.1",
     "tsdown": "0.14.2",
     "typescript": "catalog:"
   }
