@@ -15,7 +15,7 @@
     "@types/node": "catalog:",
     "fast-extract": "^1.4.3",
     "jiti": "^2.4.1",
-    "tar": "^7.4.3",
+    "tar": "^7.5.11",
     "typescript": "catalog:"
   }
 }
